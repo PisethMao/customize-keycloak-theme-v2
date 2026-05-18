@@ -1,0 +1,5 @@
+@import url(./main.css);
+body.kcBodyClass {
+    background: url(../assets/vanilla-background.png) no-repeat center center fixed;
+    background-size: cover;
+}
